@@ -1,3 +1,7 @@
 The Iassi are a group of nomadic peoples from the coasts and rivers of southern Angara and below. The Iassi are known for their iconic long barges, which serve as their primary means of transportation and housing.
 
-During the summer months, the Iassi tend to travel back and forth from Angara to the southern regions to trade wares and goods. When winter approaches, and to prevent getting stuck in frozen waterways, the Iassi travel back south where they spend most of their winter doing small trade and fishing. With the onset of spring, they set sail north once more. As such, the arrival of the Iassi in Angara is considered as much a part of spring as the blooming of flowers is.
+During the summer months, the Iassi tend to travel back and forth from Angara to the southern regions to trade wares and goods. When winter approaches, and to prevent getting stuck in frozen waterways, the Iassi travel back south where they spend most of their winter doing small trade and fishing. With the onset of spring, they set sail north once more. As such, the arrival of the Iassi in Angara is considered by many as much a part of spring as the blooming of flowers is.
+
+Iassi people tend to travel in fleets of 10 or more barges, some of which may be strapped together to make catamarans or trimarans in order to ship more goods. During summer in large cities, it is a common sight to have waterways filled with Iassi long barges.
+
+The relationship of Angarans and Iassi people is difficult. On one hand, the Iassi are a solid and important means of trade in the region. On the other hand, Iassi people are sometimes known to engage in criminal activities and organized crime, making major waterways dangerous during the summer months and inciting violence with the locals.
