@@ -1,0 +1,1 @@
+The Iassi are a group of nomadic peoples from the coasts and rivers of southern Angara and below. The Iassi are known for their iconic long barges, which serve as their primary means of transportation and housing.
