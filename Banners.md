@@ -47,3 +47,12 @@ If the trails are of a single color, that of the field, no twines are necessary,
 For two colors both rows of the twine will be colored with the color that is not the base color
 
 For three colors, each row will be colored with one of the two colors that are not the base color. The lower row should be that of the most out-standing color, with respect to the field.
+
+## Depicted in the image
+
+* The General Angaran Government, commonly known as the Imperial Government, was the ruling body of the Empire.
+* The White-Robe order, or simply White-robes, were the monastic order that founded the empire and controlled it for much of its existence.
+* The Oriomande clan was/is one of the largest and most influential clans in Angara
+* The Inomari clan was a prominent clan before the formation of the Empire
+* The Inomari Blue-Guard, a Norn military group loyal to the Inomari clan, made up the bulk of the Inomari heavy infantry, as was usually the case with Norn mercenaries throughout Angara. Norn peoples did not traditionally employ banners but, since Blue-Guards were employed by Angaran clans, they had to conform.
+* The Mardis clan was a Yohari state (inland from Angara) and one of the few non-Angaran groups to be accepted as a full-fledged clan within the Empire.
